@@ -350,6 +350,11 @@ img {
     transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
+/* cards with no "Show Details" button: no gap to indent from */
+.project-links + .back-to-portfolio {
+    margin-left: 0;
+}
+
 .back-to-portfolio:hover {
     color: #2563eb;
     background: #e8eef6;

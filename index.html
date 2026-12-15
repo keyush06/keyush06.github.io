@@ -339,6 +339,15 @@ where I was advised by Prof. <a href="https://www.cis.upenn.edu/~ungar/">Lyle Un
 		</div>
 
 		<div class="portfolio-card">
+			<div class="portfolio-card-header" style="border-left: 4px solid #d97706;">
+				<span class="portfolio-icon">&#9878;&#65039;</span> LLM Alignment &amp; Evals
+			</div>
+			<ul class="portfolio-list">
+				<li><a href="#openmlr-redteam">OpenMLR: Red-Teaming an Eval Grader</a><span class="portfolio-tag">Red Teaming &middot; LLM Evals &middot; Python</span></li>
+			</ul>
+		</div>
+
+		<div class="portfolio-card">
 			<div class="portfolio-card-header" style="border-left: 4px solid #059669;">
 				<span class="portfolio-icon">&#128065;</span> Computer Vision
 			</div>
@@ -601,6 +610,22 @@ Check out my ongoing projects in the section below.
 	<h2>Project Descriptions</h2>
 
 	<div class="project-cards-container">
+
+	<div class="project-card" id="openmlr-redteam">
+		<div class="project-summary">
+			<h3>OpenMLR and Eval: Red-Teaming an AI Reviewer's Grader</h3>
+			<span class="portfolio-tag">Red Teaming &middot; LLM Evals &middot; Grader Hardening &middot; Python</span>
+			<ul>
+				<li>Red-teamed the eval grader of OpenMLR, an open-source LLM tool by Prosper Otemuyiwa that pre-checks pharma ads like a medical, legal and regulatory (MLR) review - scripted reviewers that read nothing passed <b>12/12</b> test ads, beating the real pipeline's 10/12.</li>
+				<li>Designed <b>3 grader fixes</b> that send each cheat back to the do-nothing baseline (4/12) or its pre-cheat score while the honest reviewer still passes <b>12/12</b>, then attacked my own fixes and documented the <b>2 gaps</b> they still miss.</li>
+			</ul>
+			<div class="project-links">
+				<a href="https://github.com/keyush06/openMLR-and-Eval">code</a>
+				<a href="https://github.com/keyush06/openMLR-and-Eval/blob/main/redteam/README.md">write-up</a>
+			</div>
+			<a href="#portfolio" class="back-to-portfolio">Back to Portfolio</a>
+		</div>
+	</div>
 
 	<div class="project-card" id="surgical-extraction">
 		<div class="project-summary">
