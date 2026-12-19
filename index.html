@@ -15,7 +15,7 @@
 	<h1>Keyush</h1>
 
 	<h3 id="header-links">
-		<a href="assets/Resume__Keyush_EWS.pdf" class="red-link">Resume</a>
+		<a href="assets/Resume__Keyush_SL.pdf" class="red-link">Resume</a>
 		| <a href="https://scholar.google.com/citations?user=MLffnpkAAAAJ&hl=en" class="red-link">Google Scholar</a>
 		| <a href="https://github.com/keyush06" class="red-link">Github</a>
 		| <a href="https://www.linkedin.com/in/keyush-shah-3a1b32184/" class="red-link">LinkedIn</a>
@@ -139,22 +139,22 @@ where I was advised by Prof. <a href="https://www.cis.upenn.edu/~ungar/">Lyle Un
 	<div class="exp-grid">
 		<div class="exp-card">
 			<div class="exp-date">Aug 2025 - Present</div>
-			<h3 class="exp-company"><a href="assets/Resume__Keyush_EWS.pdf">Omnicom</a></h3>
+			<h3 class="exp-company"><a href="assets/Resume__Keyush_SL.pdf">Omnicom</a></h3>
 			<div class="exp-role">Software Engineer, ML</div>
 		</div>
 		<div class="exp-card">
 			<div class="exp-date">2024 - 2025</div>
-			<h3 class="exp-company"><a href="assets/Resume__Keyush_EWS.pdf">Penn Medicine</a></h3>
+			<h3 class="exp-company"><a href="assets/Resume__Keyush_SL.pdf">Penn Medicine</a></h3>
 			<div class="exp-role">AI Researcher</div>
 		</div>
 		<div class="exp-card">
 			<div class="exp-date">2024</div>
-			<h3 class="exp-company"><a href="assets/Resume__Keyush_EWS.pdf">Universal Media</a></h3>
+			<h3 class="exp-company"><a href="assets/Resume__Keyush_SL.pdf">Universal Media</a></h3>
 			<div class="exp-role">Data Science Intern</div>
 		</div>
 		<div class="exp-card">
 			<div class="exp-date">2022 - 2023</div>
-			<h3 class="exp-company"><a href="assets/Resume__Keyush_EWS.pdf">IIFL Finance Ltd</a></h3>
+			<h3 class="exp-company"><a href="assets/Resume__Keyush_SL.pdf">IIFL Finance Ltd</a></h3>
 			<div class="exp-role">Assistant Manager</div>
 		</div>
 	</div>
@@ -198,14 +198,14 @@ where I was advised by Prof. <a href="https://www.cis.upenn.edu/~ungar/">Lyle Un
 		// now we look for all the links with the CSS atributor in the DOM, and append the version based on the 
 		
 		var resume_path = {
-			'swe': 'assets/Resume__Keyush_EWS.pdf',
+			'swe': 'assets/Resume__Keyush_SL.pdf',
 			'mle': 'assets/Resume__Keyush_ELM.pdf',
 			'res': 'assets/Resume__Keyush_EWSR.pdf'
 		};
 
 		var target = resume_path[version] || resume_path['swe']; // default to swe if version is not recognized
 		if (target){
-			var all_links = document.querySelectorAll('a[href="assets/Resume__Keyush_EWS.pdf"]');
+			var all_links = document.querySelectorAll('a[href="assets/Resume__Keyush_SL.pdf"]');
 			all_links.forEach(function(link) {
 				link.href = target;
 			});
